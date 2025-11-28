@@ -1,0 +1,194 @@
+# Getting Started
+
+Welcome to Lead Agent! This guide will walk you through setting up your account and launching your first lead qualification campaign.
+
+## Step 1: Create Your Account
+
+1. **Visit the Lead Agent Platform**
+   - Go to your invitation link or sign up at the main portal
+   - Click "Sign Up" or "Get Started"
+
+2. **Sign Up with Email or SSO**
+   - Enter your email address
+   - Or use Google/Microsoft single sign-on
+   - Verify your email address
+
+3. **Create Your Organization**
+   - Choose a unique organization name (e.g., "Acme Corporation")
+   - Select your subdomain (e.g., `acme.leads.site`)
+   - This will be your branded assessment URL
+
+## Step 2: Access Your Dashboard
+
+Once logged in, you'll see your admin dashboard at `/dashboard`.
+
+**Main Navigation:**
+- **Dashboard** - Overview of your leads and activity
+- **Leads** - View and manage all submitted leads
+- **Analytics** - Track performance metrics
+- **Admin** - Configure your account settings
+  - Quiz Builder
+  - Email Sequences
+  - AI Settings
+  - Branding
+  - Knowledge Base
+  - Team Settings
+
+## Step 3: Configure Your Settings
+
+### Set Up Email Configuration
+
+1. Navigate to **Admin → Email Settings**
+2. Configure your sender information:
+   - **From Name:** Your company name (e.g., "Acme Sales Team")
+   - **From Email:** Your verified email address
+   - **Quiz Completion Redirect:** Where leads go after completing the quiz
+
+3. Configure AI workflow settings:
+   - **Enable AI Research:** Toggle on to activate automatic research
+   - **Qualification Threshold:** Set the minimum score (0-100) to trigger AI workflows
+
+### Configure AI Provider (Optional)
+
+By default, you'll use platform AI credits. To use your own API keys:
+
+1. Go to **Admin → AI Settings**
+2. Choose your provider:
+   - **Platform Default** - Free tier with monthly limits
+   - **OpenRouter** - Recommended, access to 100+ models
+   - **OpenAI** - Direct GPT-4 access
+   - **Anthropic** - Claude models
+
+3. Enter your API key (encrypted and stored securely)
+4. Select your preferred models for chat and embeddings
+5. Configure usage tracking and cost alerts
+
+See the [AI Settings Guide](/ai-settings) for details.
+
+## Step 4: Customize Your Branding
+
+Make Lead Agent look like your brand:
+
+1. Go to **Admin → Branding**
+2. Upload your logo
+3. Set your brand colors (primary and secondary)
+4. Customize your landing page:
+   - Hero title and subtitle
+   - Call-to-action text
+   - Feature sections
+
+See the [Branding Guide](/branding) for details.
+
+## Step 5: Build Your Assessment Quiz
+
+Create your first lead qualification quiz:
+
+1. Navigate to **Admin → Quiz**
+2. Click **"Add Question"**
+3. Create questions to qualify leads:
+   - Contact information (name, email, company)
+   - Company size
+   - Budget range
+   - Pain points
+   - Timeline
+   - Decision-making authority
+
+4. Configure scoring for each question:
+   - Set **Scoring Weight** (0-10) for importance
+   - Assign **Points** to each answer option
+   - Higher scores = better qualified leads
+
+See the [Quiz Builder Guide](/quiz-builder) for detailed instructions.
+
+## Step 6: Set Up Email Sequences
+
+Configure automated email nurture campaigns:
+
+1. Go to **Admin → Email Sequences**
+2. Click **"Add Email Sequence"**
+3. Create sequences for each lead tier:
+   - **Cold Leads** (0-40 score) - Educational content
+   - **Warm Leads** (41-70 score) - Value proposition
+   - **Hot Leads** (71-85 score) - Sales engagement
+   - **Qualified Leads** (86-100 score) - Personalized AI emails
+
+4. For each email, configure:
+   - Subject line (use variables like `{{name}}`, `{{company}}`)
+   - Email body
+   - Delay (days after previous email)
+
+See the [Email Sequences Guide](/email-sequences) for details.
+
+## Step 7: Add Knowledge Base Content (Optional)
+
+Help AI research your leads better by uploading your content:
+
+1. Navigate to **Admin → Knowledge Base**
+2. Click **"Add Document"**
+3. Upload or paste content:
+   - Product documentation
+   - Case studies
+   - Sales materials
+   - FAQ documents
+   - Industry guides
+
+The AI will reference this content when researching and writing personalized emails.
+
+## Step 8: Share Your Assessment
+
+You're ready to start collecting leads!
+
+**Your Assessment URL:**
+```
+https://yourcompany.leads.site
+```
+
+**Ways to share:**
+- Add to your website navigation
+- Include in email signatures
+- Share on social media
+- Use in paid advertising
+- Add to marketing emails
+- Include in webinar follow-ups
+
+## Step 9: Manage Incoming Leads
+
+As leads complete your assessment:
+
+1. **View Leads Dashboard** - See all submitted leads at `/leads`
+2. **Review AI Research** - Click on a lead to see AI-generated insights
+3. **Approve Personalized Emails** - Review and approve AI-drafted emails
+4. **Track Status** - Monitor which leads have been contacted
+
+See the [Lead Management Guide](/leads) for details.
+
+## Step 10: Invite Team Members
+
+Collaborate with your team:
+
+1. Go to **Admin → Team Settings**
+2. Click **"Invite Member"**
+3. Enter their email address
+4. Assign role:
+   - **Admin** - Full access to configure settings
+   - **Member** - View leads and analytics only
+
+## Next Steps
+
+Now that you're set up, explore these guides:
+
+- [Quiz Builder](/quiz-builder) - Advanced quiz creation tips
+- [Email Sequences](/email-sequences) - Optimize your nurture campaigns
+- [Lead Management](/leads) - Best practices for handling leads
+- [Analytics](/analytics) - Track and improve performance
+- [AI Settings](/ai-settings) - Configure advanced AI options
+
+## Need Help?
+
+- 📧 **Email Support:** support@littletownlabs.site
+- 📚 **Documentation:** Browse all guides in the sidebar
+- 🎥 **Video Tutorials:** Coming soon!
+
+---
+
+**Ready to build your quiz?** → [Quiz Builder Guide](/quiz-builder)

@@ -1,0 +1,183 @@
+# AI Settings
+
+Configure how AI researches your leads and generates personalized content.
+
+## Overview
+
+Lead Agent uses AI to:
+- Research company information and news
+- Analyze technology stacks
+- Generate personalized email drafts
+- Query your knowledge base for relevant content
+
+## AI Provider Options
+
+### Platform Default (Free Tier)
+
+**Includes:**
+- 100 AI workflows per month
+- Access to Claude and GPT models
+- No API key needed
+- Perfect for getting started
+
+**Limits:**
+- Monthly quota resets automatically
+- Overage charges apply
+
+### Bring Your Own Key (BYOK)
+
+Use your own API keys for unlimited usage at cost.
+
+**Supported Providers:**
+- **OpenRouter** (Recommended) - Access to 100+ models
+- **OpenAI** - Direct GPT-4 access
+- **Anthropic** - Claude models
+
+## Setting Up BYOK
+
+### OpenRouter (Recommended)
+
+1. Go to [OpenRouter.ai](https://openrouter.ai)
+2. Create account and add credits
+3. Generate API key
+4. In Lead Agent:
+   - Navigate to **Admin → AI Settings**
+   - Select **OpenRouter**
+   - Paste your API key (starts with `sk-or-v1-`)
+   - Choose models:
+     - **Chat:** `anthropic/claude-3.5-sonnet` or `openai/gpt-4o`
+     - **Embedding:** `text-embedding-3-small`
+
+**Why OpenRouter?**
+- Access to 100+ models from one API
+- Competitive pricing
+- Automatic fallbacks
+- Easy to switch models
+
+### OpenAI Direct
+
+1. Get API key from [platform.openai.com](https://platform.openai.com)
+2. In Lead Agent → AI Settings
+3. Select **OpenAI**
+4. Enter key (starts with `sk-`)
+5. Choose models (GPT-4o recommended)
+
+### Anthropic Direct
+
+1. Get API key from [console.anthropic.com](https://console.anthropic.com)
+2. In Lead Agent → AI Settings
+3. Select **Anthropic**
+4. Enter key (starts with `sk-ant-`)
+5. Choose model (Claude 3.5 Sonnet recommended)
+
+## Model Selection
+
+### Chat Models
+
+Used for:
+- Lead research
+- Email generation
+- Qualification analysis
+
+**Recommended:**
+- `anthropic/claude-3.5-sonnet` - Best overall quality
+- `openai/gpt-4o` - Fast and reliable
+- `openai/gpt-4o-mini` - Budget option
+
+### Embedding Models
+
+Used for:
+- Knowledge base search
+- Semantic similarity
+
+**Recommended:**
+- `text-embedding-3-small` - Good balance
+- `text-embedding-3-large` - Higher quality
+
+## Usage Tracking
+
+Enable detailed usage tracking:
+
+1. Go to **Admin → AI Settings**
+2. Toggle **Usage Tracking** ON
+3. Configure:
+   - **Monthly Cost Alerts** - Get notified at spending thresholds
+   - **Alert Email** - Where to send notifications
+
+**What's Tracked:**
+- Tokens used (input/output)
+- Cost per request
+- Model used
+- Operation type
+- Success/failure rates
+
+**View Reports:**
+- Navigate to **Analytics → AI Usage**
+- See monthly spending
+- Break down by operation type
+- Export to CSV
+
+## Cost Management
+
+### Estimated Costs (BYOK)
+
+**Per qualified lead with AI research:**
+- Research: ~$0.02-0.05
+- Email generation: ~$0.01-0.03
+- Total: ~$0.03-0.08 per lead
+
+**Monthly estimates:**
+- 100 qualified leads: ~$3-8
+- 500 qualified leads: ~$15-40
+- 1,000 qualified leads: ~$30-80
+
+### Cost Optimization
+
+**Use cheaper models for:**
+- Non-critical operations
+- High-volume tasks
+- Testing
+
+**Use premium models for:**
+- Qualified leads (86-100 score)
+- Important email generation
+- Complex research
+
+## Security
+
+Your API keys are:
+- ✅ Encrypted with AES-256-GCM
+- ✅ Stored securely in database
+- ✅ Never logged or exposed
+- ✅ Only decrypted when making AI requests
+
+## Troubleshooting
+
+### API Key Invalid
+
+- Check you copied the full key
+- Verify key is active in provider dashboard
+- Ensure sufficient credits/balance
+
+### High Costs
+
+- Review usage in Analytics
+- Consider using cheaper models
+- Reduce AI research frequency
+- Increase qualification threshold
+
+### Slow Performance
+
+- Try faster models (gpt-4o-mini)
+- Check provider status page
+- Contact support if persistent
+
+## Next Steps
+
+- [Upload Knowledge Base](/knowledge-base) content for better research
+- [Review Analytics](/analytics) to track AI usage
+- [Optimize Quiz Scoring](/quiz-builder) to control AI triggers
+
+## Need Help?
+
+Contact support at support@littletownlabs.site

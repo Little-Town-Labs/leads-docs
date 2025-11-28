@@ -1,15 +1,34 @@
 {
-  "index": "Introduction",
-  "another": "Another Page",
-  "advanced": "Advanced (A Folder)",
-  "about": {
-    "title": "About",
+  "index": {
+    "title": "Introduction",
     "type": "page"
   },
-  "contact": {
-    "title": "Contact ↗",
-    "type": "page",
-    "href": "https://twitter.com/shuding_",
-    "newWindow": true
+  "getting-started": {
+    "title": "Getting Started",
+    "type": "page"
+  },
+  "quiz-builder": {
+    "title": "Quiz Builder",
+    "type": "page"
+  },
+  "email-sequences": {
+    "title": "Email Sequences",
+    "type": "page"
+  },
+  "ai-settings": {
+    "title": "AI Settings",
+    "type": "page"
+  },
+  "leads": {
+    "title": "Lead Management",
+    "type": "page"
+  },
+  "branding": {
+    "title": "Branding",
+    "type": "page"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "type": "page"
   }
 }

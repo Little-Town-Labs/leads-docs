@@ -1,0 +1,315 @@
+# Quiz Builder Guide
+
+Learn how to create effective assessment quizzes that qualify the right leads for your business.
+
+## Overview
+
+The Quiz Builder lets you create custom multi-step assessments to qualify leads based on your specific criteria. Each question can be scored, weighted, and configured to help identify your ideal customers.
+
+## Accessing the Quiz Builder
+
+1. Log into your Lead Agent dashboard
+2. Navigate to **Admin → Quiz**
+3. Click **"Add Question"** to create new questions
+
+## Question Types
+
+### Contact Info
+
+Collects basic lead information (required for first question).
+
+**Fields you can collect:**
+- Full Name (required)
+- Email (required)
+- Company Name (required)
+- Phone Number (optional)
+- Job Title (optional)
+
+**Configuration:**
+- Mark fields as required or optional
+- Customize field labels
+- Add placeholder text
+
+**Scoring:** Contact info questions typically have 0 weight (no scoring).
+
+### Multiple Choice
+
+Single-selection questions for qualifying criteria.
+
+**Use cases:**
+- Company size
+- Budget range
+- Timeline to purchase
+- Current solution
+- Decision-making authority
+
+**Configuration:**
+- Question text and subtitle
+- 2-7 answer options
+- Score value for each option (0-100 points)
+- Scoring weight (1-10) - How important is this question?
+- Mark as required
+
+**Example:**
+```
+Question: What's your company size?
+
+Options:
+- 1-10 employees (Score: 30)
+- 11-50 employees (Score: 70)
+- 51-200 employees (Score: 100)
+- 201+ employees (Score: 80)
+
+Scoring Weight: 8 (very important)
+```
+
+### Checkbox
+
+Multiple-selection questions for gathering multiple data points.
+
+**Use cases:**
+- Pain points (select all that apply)
+- Current tools being used
+- Challenges faced
+- Features of interest
+
+**Configuration:**
+- Minimum selections required
+- Score for each selected option
+- Scoring weight
+- Mark as required
+
+**Example:**
+```
+Question: What are your biggest challenges? (Select all that apply)
+
+Options:
+☐ Too many unqualified leads (Score: 100)
+☐ Manual research takes too long (Score: 100)
+☐ Low conversion rates (Score: 80)
+☐ No nurturing system (Score: 70)
+
+Min Selections: 1
+Scoring Weight: 10 (extremely important)
+```
+
+### Text
+
+Open-ended questions for detailed responses.
+
+**Use cases:**
+- Specific requirements
+- Current workflow description
+- Goals and objectives
+- Additional comments
+
+**Configuration:**
+- Placeholder text
+- Mark as required
+- Scoring weight (typically lower)
+
+**Note:** Text responses don't contribute to automatic scoring, but AI can analyze them during research.
+
+## Scoring System
+
+### How Scoring Works
+
+1. **Answer Points** - Each answer option has a score (0-100)
+2. **Question Weight** - Each question has a weight (0-10) for importance
+3. **Final Calculation:**
+   ```
+   Lead Score = Sum of (Answer Points × Question Weight) / Max Possible Points × 100
+   ```
+
+### Scoring Best Practices
+
+**High Weight (8-10)** - Critical qualifying factors
+- Budget range
+- Timeline to purchase
+- Pain points matching your solution
+- Decision-making authority
+
+**Medium Weight (5-7)** - Important but not deal-breakers
+- Company size
+- Current tools
+- Team size
+
+**Low Weight (1-4)** - Nice to know
+- Industry
+- How they heard about you
+
+**Zero Weight (0)** - Information gathering only
+- Contact details
+- Open-ended text responses
+
+### Lead Tiers
+
+Based on final score, leads are automatically categorized:
+
+- **Cold (0-40)** - Low fit, long nurture needed
+- **Warm (41-70)** - Moderate fit, education focus
+- **Hot (71-85)** - Good fit, ready for sales engagement
+- **Qualified (86-100)** - Perfect fit, high priority
+
+## Building an Effective Quiz
+
+### Question Order
+
+**Recommended flow:**
+
+1. **Contact Info** - Always first
+2. **Qualifying Questions** - Most important criteria
+3. **Pain Points** - What problems do they have?
+4. **Budget/Timeline** - Can they buy?
+5. **Additional Info** - Nice-to-have details
+
+### Number of Questions
+
+**Best practice:** 8-15 questions
+
+- **Too few (<5):** Not enough data to qualify properly
+- **Optimal (8-15):** Good balance of data vs. completion rate
+- **Too many (>20):** High abandonment rate
+
+### Writing Good Questions
+
+**Do:**
+- ✅ Be specific and clear
+- ✅ Use language your audience understands
+- ✅ Ask one thing per question
+- ✅ Provide relevant answer options
+
+**Don't:**
+- ❌ Use industry jargon unnecessarily
+- ❌ Ask multiple questions in one
+- ❌ Have too many answer options (max 7)
+- ❌ Make every question required
+
+## Managing Questions
+
+### Edit a Question
+
+1. Go to **Admin → Quiz**
+2. Click the **Edit** icon (pencil) next to the question
+3. Make your changes
+4. Click **"Update Question"**
+
+### Delete a Question
+
+1. Go to **Admin → Quiz**
+2. Click the **Delete** icon (trash) next to the question
+3. Confirm deletion
+
+**Warning:** Deleting questions may affect historical lead scores.
+
+### Reorder Questions
+
+1. Drag and drop questions using the handle icon (six dots)
+2. Questions are automatically renumbered
+3. Lead-facing quiz updates immediately
+
+## Testing Your Quiz
+
+Before sharing with leads:
+
+1. Visit your assessment URL: `https://yourcompany.leads.site`
+2. Complete the quiz as a prospect would
+3. Check the scoring results in your dashboard
+4. Verify email sequences trigger correctly
+5. Review the AI research output
+
+### Test Checklist
+
+- ✅ All questions display correctly
+- ✅ Required fields are enforced
+- ✅ Scoring produces expected tier assignments
+- ✅ Thank you page redirects properly
+- ✅ Email sequences trigger for each tier
+- ✅ AI research activates for qualified leads
+
+## Advanced Tips
+
+### Conditional Logic (Future Feature)
+
+Coming soon: Show/hide questions based on previous answers.
+
+### A/B Testing Questions
+
+Track which questions best predict closed deals:
+
+1. Review **Analytics → Question Performance**
+2. See which questions qualified leads have in common
+3. Adjust weights to optimize
+
+### Progressive Profiling
+
+Reduce question count by pre-filling known information:
+- Integrate with your CRM
+- Use URL parameters to pre-fill
+- Only ask new questions on repeat visitors
+
+## Common Use Cases
+
+### B2B SaaS Qualification
+
+Focus on:
+- Company size and revenue
+- Current tech stack
+- Budget authority
+- Implementation timeline
+- Pain points solved by your product
+
+### Service Business Qualification
+
+Focus on:
+- Project budget
+- Timeline
+- Decision maker involvement
+- Specific requirements
+- Previous experiences
+
+### E-commerce Lead Generation
+
+Focus on:
+- Purchase intent
+- Budget range
+- Product interests
+- Urgency
+- Company/use case
+
+## Troubleshooting
+
+### Low Completion Rates
+
+If <50% complete your quiz:
+- Reduce number of questions
+- Make more questions optional
+- Simplify language
+- Add progress indicator visibility
+
+### All Leads Scoring Low
+
+If most leads are cold:
+- Review answer point values
+- Adjust scoring weights
+- Ensure high-value answers have high scores
+- Consider lowering tier thresholds
+
+### All Leads Scoring High
+
+If everyone appears qualified:
+- Make scoring more strict
+- Increase weights on critical questions
+- Add disqualifying questions
+- Review point distributions
+
+## Next Steps
+
+- [Set up Email Sequences](/email-sequences) for each lead tier
+- [Configure AI Settings](/ai-settings) to enhance research
+- [Customize Branding](/branding) for your assessment page
+- [Review Lead Management](/leads) best practices
+
+## Need Help?
+
+Contact support at support@littletownlabs.site

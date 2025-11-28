@@ -3,4 +3,9 @@ const withNextra = require('nextra')({
   themeConfig: './theme.config.tsx',
 })
 
-module.exports = withNextra()
+module.exports = withNextra({
+  // basePath: '/leads-agent/docs', // Commented out for local dev - enable for production
+  images: {
+    unoptimized: true, // For static export compatibility
+  },
+})
